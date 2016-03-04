@@ -4,7 +4,7 @@ Fromat des données KPI en entrée:
 * sitedata - un tableau qui contient les données d'un site (au format timestamp, in, out,...)
 * allsitedata - un tableau qui contient les données de tous les sites (au format siteid, sitedata)
 * indicateur - l'indicateur à utiliser pour le calcul (par ex., in, out)
-* period - la période utilisée pour le calcul 
+* period - la période utilisée pour le calcul (avec startDate et endDate)
 * omitValue, omitTable - booleans qui indiquent qu'il ne faut pas calculer une valeur/tableau en sortie
 
 Quelques remarques:
